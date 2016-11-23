@@ -1,8 +1,10 @@
 Welcome to the reliable-master wiki!    
 
 ### 改造目的：    
-    该分支是从reliable-master2.0分支fork而来进行改造，改造的目的在于原先的架构设计不符合云测的概念，对于reliable-master2.0而言，一台slave只能同时跑一个任务这样的逻辑，太浪费资源。对于企业而言，很可能是想将所有的手机设备，包括Android手机，Android平板，iPhone手机及iPhone平板全部接入一台或者多台mac机器，linux服务器或者windows服务器。而且很可能是想通过某个应用脚本的自动化是针对某台手机型号进行运行的。针对reliable-master2.0的很多弊端，这里单独fork分支进行改造。    
 
+* 该分支是从reliable-master2.0分支fork而来进行改造，改造的目的在于原先的架构设计不符合云测的概念，对于reliable-master2.0而言，一台slave只能同时跑一个任务这样的逻辑，太浪费资源。对于企业而言，很可能是想将所有的手机设备，包括Android手机，Android平板，iPhone手机及iPhone平板全部接入一台或者多台mac机器，linux服务器或者windows服务器。而且很可能是想通过某个应用脚本的自动化是针对某台手机型号进行运行的。针对reliable-master2.0的很多弊端，这里单独fork分支进行改造。    
+
+------
 
 ### 目前需要做的改造任务如下：    
 1. 业务系统发起任务或者创建job，调用master创建任务job，master需要提供接口    
