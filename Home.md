@@ -16,3 +16,16 @@ Welcome to the reliable-master wiki!
 7. 编写脚本公共指令分装，公共部分提取出来，测试人员只需要编写具体的操作逻辑，驱动初始化，退出进行封装，不需要测试人员再编写    
 8. 脚本录制器    
 9. 页面脚本编辑器，简单的直接textarea    
+
+
+------
+
+### 接口调用 
+
+
+1.刷新设备接口     
+curl -i http://localhost:3333/api/matc/devices/devices_refresh
+
+2.发送job请求    
+
+curl -d "repositoryUrl=https://github.com/CodeToSurvive1/bank_sample.git&repositoryBranch=dev&serialNumber=DU2MYN146D002912" http://localhost:3333/api/matc/jobs/add
