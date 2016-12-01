@@ -29,3 +29,8 @@ curl -i http://localhost:3333/api/matc/devices/devices_refresh
 2.发送job请求    
 
 curl -d "repositoryUrl=https://github.com/CodeToSurvive1/bank_sample.git&repositoryBranch=dev&serialNumber=DU2MYN146D002912" http://localhost:3333/api/matc/jobs/add
+
+
+3.slave运行完毕后将结果发送给master，master发送给业务系统接口,111222333.zip格式为，任务号.zip      
+
+curl  -F "filename=@/Users/mac/Desktop/111222333.zip"  http://localhost:3333/api/matc/result
