@@ -34,3 +34,7 @@ curl -d "repositoryUrl=https://github.com/CodeToSurvive1/bank_sample.git&reposit
 3.slave运行完毕后将结果发送给master，master发送给业务系统接口,111222333.zip格式为，任务号.zip      
 
 curl  -F "filename=@/Users/mac/Desktop/111222333.zip"  http://localhost:3333/api/matc/result
+
+
+
+4.master分发任务需要根据任务所指定的设备，对应分发到连接有该设备的slave【ok】    
