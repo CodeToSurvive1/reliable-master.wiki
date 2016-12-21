@@ -41,5 +41,7 @@ curl  -F "filename=@/Users/mac/Desktop/111222333.zip"  http://localhost:3333/api
 
 5.手工测试接口：
  (1)开始测试改变设备状态：http://localhost:3333/api/matc/devices/control_devices/:deviceId/run
+
  (2)结束测试改变设备状态：http://localhost:3333/api/matc/devices/control_devices/:deviceId/stop
+
  (3)删除设备：http://localhost:3333/api/matc/devices/control_devices/:deviceId/delete
